@@ -583,3 +583,9 @@ Orientação a objetos é distribuir responsabilidades de forma clara.
 Neste projeto, a classe `Aluno` concentra dados e comportamentos relacionados ao aluno. Os testes JUnit documentam e verificam esse comportamento. Os logs ajudam a observar a execução. A arquitetura aparece justamente nessa organização: cada parte do sistema tem um papel compreensível, verificável e evolutivo.
 
 Essa é uma base simples, mas poderosa, para construir sistemas maiores com mais qualidade.
+
+---
+
+### Continue na trilha
+
+Este repositório faz parte da trilha **Engenharia de Software**. Próximo passo: [teste_unitario_python](https://github.com/rodrygofesantos/teste_unitario_python). Veja todas as trilhas no [perfil do Prof. Rodrigo Fernandes dos Santos](https://github.com/rodrygofesantos).
